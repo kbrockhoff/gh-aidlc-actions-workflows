@@ -35,7 +35,7 @@ jobs:
           tar -xzf "${RUNNER_TEMP}/dolt.tar.gz" -C "${RUNNER_TEMP}"
           echo "${RUNNER_TEMP}/dolt-linux-amd64/bin" >> "${GITHUB_PATH}"
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           working-directory: workflows/beads-elt
           enable-cache: true
@@ -67,7 +67,7 @@ jobs:
           terraform init -backend=false -input=false
           terraform validate
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
 
       - name: Lint CloudFormation example
         run: uvx cfn-lint==1.61.0 cloudformation/beads-elt-role.yaml
