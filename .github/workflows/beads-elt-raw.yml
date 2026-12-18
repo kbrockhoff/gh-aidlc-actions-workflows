@@ -5,7 +5,7 @@ name: Beads ELT raw load
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 26 * * *"
   workflow_dispatch:
     inputs:
       force:
